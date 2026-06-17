@@ -4,7 +4,7 @@ const Navbar = () => {
   return (
     <nav className="absolute top-0 inset-x-0 z-50 flex items-center justify-between px-8 py-6">
       <div className="text-white font-semibold text-xl tracking-tight">
-        qintara
+        FinishIt
       </div>
       
       <div className="hidden md:flex items-center gap-6 bg-white/5 backdrop-blur-md rounded-full px-6 py-2.5 border border-white/5 text-sm text-white/70">
